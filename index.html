@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BSIT Portfolio | Bulacan Tech</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            background-color: #000;
+            color: #fff;
+        }
+
+        .top-banner {
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+        }
+
+        .header-logo {
+            width: 45%;
+            max-width: 150px;
+        }
+
+        header {
+            background: linear-gradient(45deg, red, orange, yellow, green, blue, indigo, violet);
+            background-size: 400% 400%;
+            animation: rainbowShift 10s ease infinite;
+            padding: 30px;
+            text-align: center;
+            border-bottom: 5px solid #fff;
+        }
+
+        @keyframes rainbowShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            list-style: none;
+            margin-top: 10px;
+        }
+
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 15px;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background: #fff;
+            color: #000;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 60px;
+            padding: 40px;
+            background-color: #111;
+            border-radius: 15px;
+            border: 1px solid #333;
+        }
+
+        .intro h2 {
+            margin-bottom: 20px;
+            color: #00ffcc;
+        }
+
+        .card-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .card {
+            background-color: #111;
+            width: 260px;
+            height: 260px;
+            border-radius: 50%;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            box-shadow: 0 0 15px rgba(255,255,255,0.15);
+            transition: 0.4s;
+            border: 3px solid transparent;
+            border-image: linear-gradient(to right, red, yellow, green, cyan, blue, magenta);
+            border-image-slice: 1;
+        }
+
+        /* Larger boxes for specific content */
+        .large-card {
+            width: 330px;
+            height: 330px;
+            border-radius: 40px;
+        }
+
+        .card:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 30px rgba(255,255,255,0.4);
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 0.85rem;
+            line-height: 1.4;
+            overflow-y: auto;
+            scrollbar-width: none; /* Firefox */
+            -ms-overflow-style: none;  /* IE and Edge */
+        }
+
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .card p::-webkit-scrollbar {
+            display: none;
+        }
+
+        .btn {
+            margin-top: 15px;
+            padding: 8px 15px;
+            border-radius: 50px;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            background: linear-gradient(90deg, red, yellow, green, cyan, blue, magenta);
+            background-size: 300%;
+            color: #fff;
+            transition: 0.5s;
+            flex-shrink: 0;
+        }
+
+        .btn:hover {
+            background-position: right;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #111;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            .card, .large-card {
+                width: 280px;
+                height: auto;
+                min-height: 280px;
+                border-radius: 25px;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-banner">
+        <img src="https://s3.ap-southeast-1.amazonaws.com/buckets.epicareer.com/employer/logo/20240827152038-stthomaslogo.png.png" alt="St. Thomas Logo" class="header-logo">
+    </div>
+
+    <header>
+        <h1>Aldrich Yuri Lopez Polintan</h1>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#">About</a></li>
+                <li><a href="#">Repair Log</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="intro">
+            <h2>Hardware & IT Specialist</h2>
+            <p>I am currently Studying at Dr. Yangas Colleges and Pursuing to complete Bachelor Of Science & Information Technology. Currently Adapting the College Environment to Understand and deepen my understanding at this course.</p>
+        </section>
+
+        <section class="card-grid">
+            <div class="card">
+                <h3>My Skills</h3>
+                <p>Troubleshooting, disassemble and assemble pc build or do maintenance and repair in various devices like PC and Smartphone ETC...</p>
+                <button class="btn">Show More</button>
+            </div>
+
+            <div class="card">
+                <h3>My Hobbies</h3>
+                <p>i really like to sing, ofcourse this does not related in the course but this is the most i do all the time, i also like walking alot at night, i also play alot of games, tekken tag 2 is my favorite, brawlhalla and CODM</p>
+                <button class="btn">Show More</button>
+            </div>
+
+            <div class="card">
+                <h3>Development</h3>
+                <p>Java, HTML, and SQL systems.</p>
+                <button class="btn">See Code</button>
+            </div>
+            
+            <div class="card large-card">
+                <h3>Quick Story Recap</h3>
+                <p>I was Born in October 23, 2007 im Triple Juntion, Matungao, Bulacan, Bulakan. My talent was actually discovered not related to any of these, i was discovered because of my voice that god gave to me, i was so thankfull because i get to showcase my talent & who i am. </p>
+                <button class="btn">Show More</button>
+            </div>
+            
+            <div class="card large-card">
+                <h3>Achievements</h3>
+                <p>
+                    2015-2019 Champion FBMS (Francisco Balagtas Memorial School)<br>
+                    FBMS School HYMN<br>
+                    2019 Champion RASMHS (Romeo Acuna Santos Memorial High School)<br>
+                    2023 Champion RASMHS (Romeo Acuna Santos Memorial High School)<br>
+                    DYCI DAGALAK SEASON 8 EXAM PASSER<br>
+                    2025 1st Runner Up DYCI EVENT VOCAL SOLO
+                </p>
+                <button class="btn">Details</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Freelance Technician | BSIT Student | Bulacan, Philippines</p>
+    </footer>
+
+</body>
+</html>
